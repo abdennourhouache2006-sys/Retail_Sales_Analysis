@@ -1,8 +1,8 @@
 # Project 01: Retail Sales Analysis
 
-**Company (fictional):** SuperStore
-**Role:** Junior Data Analyst
-**Level:** Easy
+- **Company (fictional):** SuperStore
+- **Role:** Junior Data Analyst
+- **Tools:** Python, pandas, matplotlib
 
 ## Business goal
 
@@ -54,6 +54,8 @@ Supplies stays negative because its losses come from lines discounted 20%.
 
 ![Total profit by sub-category](reports/profit_by_subcategory.png)
 
+![Total profit by discount level](reports/profit_by_discount.png)
+
 ![Monthly sales trend](reports/monthly_sales.png)
 
 ## Recommendations
@@ -74,9 +76,10 @@ Retail_Sales_Analysis/
 ├── data/
 │   └── Sample_Superstore.csv
 ├── notebooks/
-│   └── 01_sales_analysis_exercises.ipynb
+│   └── 01_sales_analysis.ipynb
 ├── reports/
 │   ├── monthly_sales.png
+│   ├── profit_by_discount.png
 │   └── profit_by_subcategory.png
 └── README.md
 ```
@@ -87,4 +90,4 @@ Retail_Sales_Analysis/
 pip install pandas matplotlib jupyter
 ```
 
-Open `notebooks/01_sales_analysis_exercises.ipynb` and choose **Run All**. The notebook text is in Arabic.
+Open `notebooks/01_sales_analysis.ipynb` and choose **Run All**.
